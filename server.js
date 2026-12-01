@@ -2,6 +2,7 @@
 // Two halves share one process: the Acme storefront (routes/*, written carefully) and
 // the "Security Lab" endpoints below (deliberately vulnerable, marked VULN).
 const express = require('express');
+const helmet = require('helmet');
 const cookieParser = require('cookie-parser');
 const initSqlJs = require('sql.js');
 const path = require('path');
@@ -10,6 +11,7 @@ const makeDb = require('./lib/db');
 const { layout } = require('./lib/html');
 
 const app = express();
+app.use(helmet());
 const PORT = process.env.PORT || 8080;
 
 app.use('/static', express.static(path.join(__dirname, 'public')));
