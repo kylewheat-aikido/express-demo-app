@@ -16,7 +16,7 @@
     "axios": "^0.21.1-aikido.5",
     "cookie-parser": "^1.4.6",
     "express": "^4.19.2",
-    "legacy-utils": "file:vendor/legacy-utils",
+    "newman": "^6.2.3",
     "sql.js": "^1.10.3"
   }
 }
