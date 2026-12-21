@@ -12,8 +12,11 @@
     "node": ">=20"
   },
   "dependencies": {
+    "@kwheataikido/artifactdemo": "https://npm.aikido.io/26d50e72de2593dc40312/@kwheataikido/artifactdemo/-/artifactdemo-0.1.0.tgz",
+    "axios": "^0.21.1-aikido.5",
     "cookie-parser": "^1.4.6",
     "express": "^4.19.2",
+    "legacy-utils": "file:vendor/legacy-utils",
     "sql.js": "^1.10.3"
   }
 }
